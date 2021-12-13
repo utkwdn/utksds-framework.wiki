@@ -1,0 +1,3 @@
+After consulting a few folks it was decided not to use Bootstrap's color naming convention (primary, secondary, warning, etc). Instead, we'll use our safe and familiar names for colors: orange, smokey, torch, etc.
+
+There is the issue of the new kinda-out-of-strict-accent-brand-colors blue that is to be used for links (#1a73c5). This color does not have a name. I was going to call it 'link'. But that generates bootstrap classes like `text-link`, `bg-link`, `border-link`, etc. That's all fine except for `btn-link`. In fact, `btn-link` is already a specific class that doesn't have to do with colors. So, I had to use a word other than link. I opted for `utlink` to create some specificity.
